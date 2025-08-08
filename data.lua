@@ -79,8 +79,8 @@ data:extend({
 local tungsten_cargo_wagon = table.deepcopy(data.raw["cargo-wagon"]["cargo-wagon"])
 tungsten_cargo_wagon.name = "tungsten-cargo-wagon"
 tungsten_cargo_wagon.minable.result = "tungsten-cargo-wagon"
-tungsten_cargo_wagon.inventory_size = data.raw["cargo-wagon"]["cargo-wagon"].inventory_size * 2
-tungsten_cargo_wagon.weight = data.raw["cargo-wagon"]["cargo-wagon"].weight * 1.3
+tungsten_cargo_wagon.inventory_size = data.raw["cargo-wagon"]["cargo-wagon"].inventory_size * settings.startup["trains-mk2-tungsten-capacity-multiplier"].value
+tungsten_cargo_wagon.weight = data.raw["cargo-wagon"]["cargo-wagon"].weight * settings.startup["trains-mk2-tungsten-weight-multiplier"].value
 tungsten_cargo_wagon.color = {r = 0.7, g = 0.7, b = 0.8, a = 1.0} -- Tungsten gray-blue tint
 for _, layer in pairs(tungsten_cargo_wagon.pictures.rotated.layers) do
   layer.tint = {r = 0.7, g = 0.7, b = 0.8, a = 1.0}
@@ -89,8 +89,8 @@ end
 local holmium_cargo_wagon = table.deepcopy(data.raw["cargo-wagon"]["cargo-wagon"])
 holmium_cargo_wagon.name = "holmium-cargo-wagon"
 holmium_cargo_wagon.minable.result = "holmium-cargo-wagon"
-holmium_cargo_wagon.inventory_size = data.raw["cargo-wagon"]["cargo-wagon"].inventory_size * 1
-holmium_cargo_wagon.weight = data.raw["cargo-wagon"]["cargo-wagon"].weight * 0.5
+holmium_cargo_wagon.inventory_size = data.raw["cargo-wagon"]["cargo-wagon"].inventory_size * settings.startup["trains-mk2-holmium-capacity-multiplier"].value
+holmium_cargo_wagon.weight = data.raw["cargo-wagon"]["cargo-wagon"].weight * settings.startup["trains-mk2-holmium-weight-multiplier"].value
 holmium_cargo_wagon.color = {r = 1.0, g = 0.7, b = 0.8, a = 1.0} -- Holmium pink tint
 for _, layer in pairs(holmium_cargo_wagon.pictures.rotated.layers) do
   layer.tint = {r = 1.0, g = 0.7, b = 0.8, a = 1.0}
@@ -99,8 +99,8 @@ end
 local carbon_fiber_cargo_wagon = table.deepcopy(data.raw["cargo-wagon"]["cargo-wagon"])
 carbon_fiber_cargo_wagon.name = "carbon-fiber-cargo-wagon"
 carbon_fiber_cargo_wagon.minable.result = "carbon-fiber-cargo-wagon"
-carbon_fiber_cargo_wagon.inventory_size = data.raw["cargo-wagon"]["cargo-wagon"].inventory_size * 2.1
-carbon_fiber_cargo_wagon.weight = data.raw["cargo-wagon"]["cargo-wagon"].weight * 0.8
+carbon_fiber_cargo_wagon.inventory_size = data.raw["cargo-wagon"]["cargo-wagon"].inventory_size * settings.startup["trains-mk2-carbon-fiber-capacity-multiplier"].value
+carbon_fiber_cargo_wagon.weight = data.raw["cargo-wagon"]["cargo-wagon"].weight * settings.startup["trains-mk2-carbon-fiber-weight-multiplier"].value
 carbon_fiber_cargo_wagon.max_health = data.raw["cargo-wagon"]["cargo-wagon"].max_health * 1.25
 carbon_fiber_cargo_wagon.color = {r = 0.2, g = 0.2, b = 0.2, a = 1.0} -- Carbon fiber dark tint
 for _, layer in pairs(carbon_fiber_cargo_wagon.pictures.rotated.layers) do
@@ -110,8 +110,8 @@ end
 local tungsten_fluid_wagon = table.deepcopy(data.raw["fluid-wagon"]["fluid-wagon"])
 tungsten_fluid_wagon.name = "tungsten-fluid-wagon"
 tungsten_fluid_wagon.minable.result = "tungsten-fluid-wagon"
-tungsten_fluid_wagon.capacity = data.raw["fluid-wagon"]["fluid-wagon"].capacity * 2
-tungsten_fluid_wagon.weight = data.raw["fluid-wagon"]["fluid-wagon"].weight * 1.3
+tungsten_fluid_wagon.capacity = data.raw["fluid-wagon"]["fluid-wagon"].capacity * settings.startup["trains-mk2-tungsten-capacity-multiplier"].value
+tungsten_fluid_wagon.weight = data.raw["fluid-wagon"]["fluid-wagon"].weight * settings.startup["trains-mk2-tungsten-weight-multiplier"].value
 tungsten_fluid_wagon.color = {r = 0.8, g = 0.9, b = 1.0, a = 1.0} -- Titanium blue tint
 for _, layer in pairs(tungsten_fluid_wagon.pictures.rotated.layers) do
   layer.tint = {r = 0.8, g = 0.9, b = 1.0, a = 1.0}
@@ -120,8 +120,8 @@ end
 local holmium_fluid_wagon = table.deepcopy(data.raw["fluid-wagon"]["fluid-wagon"])
 holmium_fluid_wagon.name = "holmium-fluid-wagon"
 holmium_fluid_wagon.minable.result = "holmium-fluid-wagon"
-holmium_fluid_wagon.capacity = data.raw["fluid-wagon"]["fluid-wagon"].capacity * 1
-holmium_fluid_wagon.weight = data.raw["fluid-wagon"]["fluid-wagon"].weight * 0.5
+holmium_fluid_wagon.capacity = data.raw["fluid-wagon"]["fluid-wagon"].capacity * settings.startup["trains-mk2-holmium-capacity-multiplier"].value
+holmium_fluid_wagon.weight = data.raw["fluid-wagon"]["fluid-wagon"].weight * settings.startup["trains-mk2-holmium-weight-multiplier"].value
 holmium_fluid_wagon.color = {r = 1.0, g = 0.7, b = 0.8, a = 1.0} -- Holmium pink tint
 for _, layer in pairs(holmium_fluid_wagon.pictures.rotated.layers) do
   layer.tint = {r = 1.0, g = 0.7, b = 0.8, a = 1.0}
@@ -130,8 +130,8 @@ end
 local carbon_fiber_fluid_wagon = table.deepcopy(data.raw["fluid-wagon"]["fluid-wagon"])
 carbon_fiber_fluid_wagon.name = "carbon-fiber-fluid-wagon"
 carbon_fiber_fluid_wagon.minable.result = "carbon-fiber-fluid-wagon"
-carbon_fiber_fluid_wagon.capacity = data.raw["fluid-wagon"]["fluid-wagon"].capacity * 2.1
-carbon_fiber_fluid_wagon.weight = data.raw["fluid-wagon"]["fluid-wagon"].weight * 0.8
+carbon_fiber_fluid_wagon.capacity = data.raw["fluid-wagon"]["fluid-wagon"].capacity * settings.startup["trains-mk2-carbon-fiber-capacity-multiplier"].value
+carbon_fiber_fluid_wagon.weight = data.raw["fluid-wagon"]["fluid-wagon"].weight * settings.startup["trains-mk2-carbon-fiber-weight-multiplier"].value
 carbon_fiber_fluid_wagon.max_health = data.raw["fluid-wagon"]["fluid-wagon"].max_health * 1.25
 carbon_fiber_fluid_wagon.color = {r = 0.2, g = 0.2, b = 0.2, a = 1.0} -- Carbon fiber dark tint
 for _, layer in pairs(carbon_fiber_fluid_wagon.pictures.rotated.layers) do
