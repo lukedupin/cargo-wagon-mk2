@@ -1,0 +1,9 @@
+{
+  "name": "cargo-wagon-mk2",
+  "version": "1.0.0",
+  "title": "Cargo wagon mk2",
+  "author": "Orbital917",
+  "description": "Creates cargo wagons that can be expanded and lightened from exoctic materials.",
+  "factorio_version": "2.0",
+  "dependencies": ["space-age"]
+}
