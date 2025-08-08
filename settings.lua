@@ -17,7 +17,7 @@ data:extend({
     type = "double-setting", 
     name = "trains-mk2-tungsten-weight-multiplier",
     setting_type = "startup",
-    default_value = 1.3,
+    default_value = 1.0,
     minimum_value = 0.1,
     maximum_value = 5.0,
     order = "a-b"
@@ -37,7 +37,7 @@ data:extend({
     type = "double-setting",
     name = "trains-mk2-holmium-weight-multiplier",
     setting_type = "startup", 
-    default_value = 0.5,
+    default_value = 0.4,
     minimum_value = 0.1,
     maximum_value = 5.0,
     order = "b-b"
@@ -48,7 +48,7 @@ data:extend({
     type = "double-setting",
     name = "trains-mk2-carbon-fiber-capacity-multiplier",
     setting_type = "startup",
-    default_value = 2.1,
+    default_value = 3.0,
     minimum_value = 1.0,
     maximum_value = 10.0,
     order = "c-a"
@@ -57,7 +57,7 @@ data:extend({
     type = "double-setting",
     name = "trains-mk2-carbon-fiber-weight-multiplier",
     setting_type = "startup",
-    default_value = 0.8,
+    default_value = 0.3,
     minimum_value = 0.1,
     maximum_value = 5.0,
     order = "c-b"
