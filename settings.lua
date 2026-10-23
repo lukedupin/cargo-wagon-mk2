@@ -61,5 +61,12 @@ data:extend({
     minimum_value = 0.1,
     maximum_value = 5.0,
     order = "c-b"
+  },
+  {
+    type = "bool-setting",
+    name = "trains-mk2-tint-enabled",
+    setting_type = "startup",
+    default_value = true,
+    order = "a-a"
   }
 })
